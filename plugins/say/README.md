@@ -8,7 +8,7 @@ to that connection.
 ## Set up Say
 
 ```text
-/plugin install say --marketplace deankroker/say-app
+/plugin install say --marketplace deankroker/say-app#feature/say-unified-connector
 ```
 
 After installing, open `/mcp` in Claude Code. Select the

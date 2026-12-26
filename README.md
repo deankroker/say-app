@@ -75,7 +75,7 @@ independent product and is not endorsed by Block.
 ## Say in Claude Code
 
 ```
-/plugin marketplace add deankroker/say-app
+/plugin marketplace add deankroker/say-app#feature/say-unified-connector
 /plugin install say@say
 ```
 
