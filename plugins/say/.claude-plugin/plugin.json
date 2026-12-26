@@ -1,0 +1,9 @@
+{
+  "name": "say",
+  "version": "0.3.0",
+  "description": "Read and personalize News, manage Lists, and create Apps in your connected Say account.",
+  "author": {
+    "name": "Say"
+  },
+  "privacyPolicyUrl": "https://say.ventures/privacy"
+}

@@ -1,13 +1,16 @@
 {
   "name": "say",
-  "description": "Say and Say hey for Claude Code. Say hey: your iMessage history, answered with citations, from your own Mac.",
-  "owner": { "name": "Dean Kroker", "url": "https://say.kroker.me" },
+  "description": "Connect your Say account to Claude Code.",
+  "owner": {
+    "name": "Dean Kroker",
+    "url": "https://say.kroker.me"
+  },
   "plugins": [
     {
-      "name": "say-hey",
-      "source": "./plugins/say-hey",
-      "description": "Ask your own iMessage history from Claude Code. Requires the Say hey macOS app.",
-      "version": "0.1.0"
+      "name": "say",
+      "source": "./plugins/say",
+      "description": "Use your Say account from Claude Code.",
+      "version": "0.3.0"
     }
   ]
 }

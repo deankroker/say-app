@@ -72,17 +72,22 @@ under Apache 2.0. Buzz provides the authenticated event transport, membership
 enforcement, media, sync and agent runtime beneath everything above. Say is an
 independent product and is not endorsed by Block.
 
-## Say hey
-
-Say hey is the other product: a native macOS app that reads your iMessage history on your Mac and
-surfaces what you promised, what you dropped, and where things stand — with the real message as
-evidence. It ships on the [Mac App Store](https://apps.apple.com/us/app/say-hey-message-memory/id6767099766).
-
-Its Claude Code plugin lives in this repo at [`plugins/say-hey`](plugins/say-hey):
+## Say in Claude Code
 
 ```
 /plugin marketplace add deankroker/say-app
-/plugin install say-hey@say
+/plugin install say@say
 ```
 
-Then ask Claude Code: *"What did I promise recently?"*
+Connect your Say account through the Say server in `/mcp`. Say uses the same
+account gateway as the ChatGPT integration.
+
+This marketplace draft needs the dedicated Claude Code OAuth client and its
+registered callback port before connecting to the live gateway.
+
+[Say Hey](https://apps.apple.com/us/app/say-hey-message-memory/id6767099766) is
+the standalone Mac app that imports and indexes messages. Message history is
+available in Say when the connected account has access to a Mac.
+
+For an existing `say-hey@say` installation, check that the new Say connection
+supports your workflow before disabling the previous local connector.
