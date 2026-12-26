@@ -10,7 +10,7 @@
       "name": "say",
       "source": "./plugins/say",
       "description": "Use your Say account from Claude Code.",
-      "version": "0.3.0"
+      "version": "0.4.0"
     }
   ]
 }

@@ -1,9 +1,11 @@
 {
   "name": "say",
-  "version": "0.3.0",
-  "description": "Read and personalize News, manage Lists, and create Apps in your connected Say account.",
+  "version": "0.4.0",
+  "description": "Read and update your Say news, lists, and apps from Claude Code.",
   "author": {
     "name": "Say"
   },
+  "homepage": "https://say.ventures",
+  "repository": "https://github.com/deankroker/say-app",
   "privacyPolicyUrl": "https://say.ventures/privacy"
 }

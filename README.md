@@ -79,15 +79,8 @@ independent product and is not endorsed by Block.
 /plugin install say@say
 ```
 
-Connect your Say account through the Say server in `/mcp`. Say uses the same
-account gateway as the ChatGPT integration.
-
-This marketplace draft needs the dedicated Claude Code OAuth client and its
-registered callback port before connecting to the live gateway.
-
-[Say Hey](https://apps.apple.com/us/app/say-hey-message-memory/id6767099766) is
-the standalone Mac app that imports and indexes messages. Message history is
-available in Say when the connected account has access to a Mac.
+Connect your Say account through the Say server in `/mcp`. See the [Say plugin
+setup guide](plugins/say/README.md) for permissions and available tools.
 
 For an existing `say-hey@say` installation, check that the new Say connection
 supports your workflow before disabling the previous local connector.
