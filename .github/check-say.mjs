@@ -28,3 +28,11 @@ for(const file of ['README.md','skills/say/SKILL.md']){
   const body=readFileSync(root+'/'+file,'utf8');
   assert.doesNotMatch(body,/\x60|https?:\/\/|\b[a-z]+\.[a-z]+\.[a-z]+\b|^\s*\/plugin\b/im,file);
 }
+assert.equal(release[0].description,manifest.description);
+const skill=readFileSync(root+'/skills/say/SKILL.md','utf8');
+assert.ok(skill.includes('description: '+manifest.description));
+for(const term of ['bookmark','preferences','extra access','delete','send','list','profile','post','app']){
+  for(const copy of [manifest.description,readFileSync(root+'/README.md','utf8')]){
+    assert.ok(copy.toLowerCase().includes(term),'Missing permission disclosure for '+term);
+  }
+}

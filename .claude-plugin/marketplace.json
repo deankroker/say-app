@@ -15,8 +15,8 @@
     {
       "name": "say-ventures",
       "source": "./plugins/say",
-      "description": "Use your saved Say news and private lists from Claude Code.",
-      "version": "0.6.1"
+      "description": "Read News and lists, save bookmarks and edit preferences. Extra access allows News and app edits and deletions. Approve list and profile changes, post edits, sends and deletes in Say.",
+      "version": "0.6.2"
     }
   ]
 }

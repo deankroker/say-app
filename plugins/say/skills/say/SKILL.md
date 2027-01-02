@@ -1,6 +1,6 @@
 ---
 name: say
-description: Read saved Say News and private lists, and save articles or update News preferences when asked.
+description: Read News and lists, save bookmarks and edit preferences. Extra access allows News and app edits and deletions. Approve list and profile changes, post edits, sends and deletes in Say.
 ---
 
 Use the connected Say account and the tools Claude has discovered. If access
