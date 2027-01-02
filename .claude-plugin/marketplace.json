@@ -16,7 +16,7 @@
       "name": "say-ventures",
       "source": "./plugins/say",
       "description": "Use your saved Say news and private lists from Claude Code.",
-      "version": "0.6.0"
+      "version": "0.6.1"
     }
   ]
 }

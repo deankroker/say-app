@@ -23,3 +23,8 @@ for(const file of ['README.md','say-for-claude.md','.claude-plugin/marketplace.j
   if(/BEGIN (?:RSA |EC )?PRIVATE KEY|Bearer\s+\S{12,}|client[_-]?secret\s*["']?\s*[:=]|eyJ[\w-]{15,}\.[\w-]{10,}\.|sb_secret_|sk-ant-/i.test(content))throw Error('Potential credential in '+file);
 }
 console.log('Say package contents, version and remote OAuth configuration verified');
+// Keep setup commands and site addresses in the repository guide.
+for(const file of ['README.md','skills/say/SKILL.md']){
+  const body=readFileSync(root+'/'+file,'utf8');
+  assert.doesNotMatch(body,/\x60|https?:\/\/|\b[a-z]+\.[a-z]+\.[a-z]+\b|^\s*\/plugin\b/im,file);
+}

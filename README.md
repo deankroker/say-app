@@ -15,7 +15,7 @@ Sign in with your own Say account. Each connection has its own permissions. You 
 | Where you use Say | Get started |
 | --- | --- |
 | ChatGPT | [Open Say in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6accfef322248191bb7ebce64c0e273d) |
-| Claude Code | [Install the Say plugin](plugins/say/README.md) |
+| Claude Code | [Install the Say plugin](#install-in-claude-code) |
 | Claude | [Connect your account](say-for-claude.md) when the hosted connector is available in your directory |
 
 Try asking
@@ -27,6 +27,19 @@ Try asking
 A connection lets the assistant request data from Say. It doesn’t automatically share a note with anyone. Enter sign-in codes only on the Say sign-in screen. Never paste a password, access token, or verification code into a chat or GitHub issue.
 
 [Privacy](https://say.ventures/privacy) · [Support](https://say.ventures/support)
+
+## Install in Claude Code
+
+Run these commands in Claude Code.
+
+```text
+/plugin marketplace add deankroker/say-app
+/plugin install say-ventures@say
+```
+
+Open `/mcp`, select Say, and follow the sign-in steps. If Say does not connect,
+check that you are using the phone number on your Say account, then reconnect
+from `/mcp`.
 
 ## For developers
 
