@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "say": {
+      "type": "http",
+      "url": "https://say.ventures/api/say-gateway/mcp",
+      "oauth": {
+        "clientId": "73c82bda-048c-46a6-8acb-7a3dfea0234c",
+        "callbackPort": 18456
+      }
+    }
+  }
+}

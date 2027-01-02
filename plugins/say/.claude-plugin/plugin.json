@@ -1,0 +1,11 @@
+{
+  "name": "say",
+  "version": "0.4.1",
+  "description": "Read saved news and manage Say lists and apps from Claude Code with an approved Say connection.",
+  "author": {
+    "name": "Say Ventures LLC"
+  },
+  "homepage": "https://say.ventures",
+  "repository": "https://github.com/deankroker/say-app",
+  "privacyPolicyUrl": "https://say.ventures/privacy"
+}

@@ -86,3 +86,9 @@ Its Claude Code plugin lives in this repo at [`plugins/say-hey`](plugins/say-hey
 ```
 
 Then ask Claude Code: *"What did I promise recently?"*
+
+## Say for Claude Code
+
+The [Say plugin](plugins/say) connects approved pilot accounts to saved
+news, private lists, and apps. Its setup and privacy details are in the
+[plugin README](plugins/say/README.md).
