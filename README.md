@@ -16,7 +16,7 @@ Sign in with your own Say account. Each connection has its own permissions. You 
 | --- | --- |
 | ChatGPT | [Open Say in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6accfef322248191bb7ebce64c0e273d) |
 | Claude Code | [Install the Say plugin](#install-in-claude-code) |
-| Claude | [Connect your account](say-for-claude.md) when the hosted connector is available in your directory |
+| Claude | [Connect Say in Claude](https://claude.ai/directory/say-ventures-app) · [Setup and permissions](say-for-claude.md) |
 
 Try asking
 

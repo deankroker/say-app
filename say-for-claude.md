@@ -4,7 +4,7 @@ Use your own Say account to read your News edition, find a saved article, or che
 
 ## In Claude
 
-1. Open the Claude directory and find **Say by Say Ventures** by **Say Ventures LLC**. Select the connector and choose **Connect**.
+1. Open [Say by Say Ventures](https://claude.ai/directory/say-ventures-app) in Claude. Check that the publisher is **Say Ventures LLC** and choose **Connect**.
 2. Sign in at **say.ventures** with the phone number on your Say profile. Complete verification and authorize the connection. Each person connects their own account.
 3. Start a chat and ask “What’s in my latest Say News edition?” If you haven’t saved an edition yet, try “Which topics am I following in Say?”
 
