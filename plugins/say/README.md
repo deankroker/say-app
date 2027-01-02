@@ -11,7 +11,7 @@ Run these commands in Claude Code.
 
 ```text
 /plugin marketplace add deankroker/say-app
-/plugin install say@say
+/plugin install say-ventures@say
 ```
 
 Open `/mcp`, select Say, and follow the sign-in steps. If Say does not connect,

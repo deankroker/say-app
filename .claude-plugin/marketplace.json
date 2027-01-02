@@ -13,10 +13,10 @@
       "version": "0.1.0"
     },
     {
-      "name": "say",
+      "name": "say-ventures",
       "source": "./plugins/say",
       "description": "Use an approved Say pilot account from Claude Code.",
-      "version": "0.4.1"
+      "version": "0.4.2"
     }
   ]
 }
