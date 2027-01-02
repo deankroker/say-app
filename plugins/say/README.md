@@ -25,6 +25,10 @@ from `/mcp`.
 You can also ask Claude to save a specific article or change your News interests.
 Only the fields you ask to change should be updated.
 
+## Additional permissions
+
+Ask “What can I do with my current Say connection?” Tools depend on the access you approved. If your version of Say shows an extra access request in **Your Say → Settings → Assistant access**, read it before deciding. You can remove extra access there. A note prepared for review stays unsent until you confirm it in Say.
+
 ## Privacy and support
 
 The plugin connects over HTTPS to the Say gateway at
