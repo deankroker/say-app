@@ -1,9 +1,7 @@
 # Say for Claude Code
 
-Use Claude Code to read saved news, see private lists, and work with apps in
-your Say account. The current release requires an approved Say pilot account.
-After you sign in, the tools Claude can use depend on the access you approve
-in Say.
+Use Claude Code to read saved news, see private lists, and save articles in
+your Say account. Sign in with your Say account to give Claude access to the supported tools.
 
 ## Connect Say
 
@@ -15,26 +13,26 @@ Run these commands in Claude Code.
 ```
 
 Open `/mcp`, select Say, and follow the sign-in steps. If Say does not connect,
-check that you are using your approved account, then reconnect from `/mcp`.
-If a tool asks you to review a change, complete that review before expecting
-the change to take effect.
+check that you are using the phone number on your Say account, then reconnect
+from `/mcp`.
 
 ## Try it
 
 - “Show me the latest edition saved in my Say News.”
 - “Which private lists have I saved in Say?”
-- “List the apps on my Say canvases.”
+- “What topics am I following in Say News?”
 
-The lists and apps examples require access to those features in your Say grant.
+You can also ask Claude to save a specific article or change your News interests.
+Only the fields you ask to change should be updated.
 
 ## Privacy and support
 
 The plugin connects over HTTPS to the Say gateway at
 `https://say.ventures/api/say-gateway/mcp`. Say receives the requests Claude
 makes and returns the requested account data to Claude. The plugin includes
-no scripts, background jobs, or bundled credentials. The owner pilot can also
-expose message history only after separate approval on the Say hey Mac app.
-To remove Claude's access, revoke the connection in Say.
+no scripts, background jobs, or bundled credentials. Say keeps saved articles and preferences until you remove them
+or delete your account under Say’s retention policy. To remove Claude's
+access, revoke the connection in Say.
 
 Read the [Say privacy policy](https://say.ventures/privacy) for how Say uses
 and retains account data, or contact [Say support](https://say.ventures/support)

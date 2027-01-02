@@ -89,6 +89,6 @@ Then ask Claude Code: *"What did I promise recently?"*
 
 ## Say for Claude Code
 
-The [Say plugin](plugins/say) connects approved pilot accounts to saved
-news, private lists, and apps. Its setup and privacy details are in the
+The [Say plugin](plugins/say) connects your Say account to saved
+news and private lists. Its setup and privacy details are in the
 [plugin README](plugins/say/README.md).

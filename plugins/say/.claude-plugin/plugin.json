@@ -1,7 +1,7 @@
 {
   "name": "say-ventures",
-  "version": "0.4.2",
-  "description": "Read saved news and manage Say lists and apps from Claude Code with an approved Say connection.",
+  "version": "0.5.0",
+  "description": "Read saved news, see your private lists, and save articles to your Say account.",
   "author": {
     "name": "Say Ventures LLC"
   },
